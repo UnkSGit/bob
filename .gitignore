@@ -15,3 +15,6 @@ examples/textures/*.hdr
 
 # Equal-time comparison outputs
 docs/render_compare/equal_time/out/
+/dist/bob.exe
+/dist/bob-windows-x64.zip
+/dist/SHA256SUMS.txt

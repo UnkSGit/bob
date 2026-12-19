@@ -1,3 +1,5 @@
+**Community Windows x64 build** &mdash; [Portable download and build guide](WINDOWS.md). The upstream instructions below describe the original distribution.
+
 # Bob
 
 **A 3D modeling, lighting and rendering engine for AI agents.** One 1.02 MB file, no dependencies.
